@@ -1,7 +1,5 @@
 This is a simple example of how to use Elasticsearch to analyze data.
 
-# Common Usage
-
 ## Query
 
 ### Simple Query
